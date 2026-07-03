@@ -1,0 +1,17 @@
+{
+  "persona": "sample_java_stakeholder_manager",
+  "facts": {
+    "role": "Java Developer",
+    "collaborates_with": "business stakeholders",
+    "seniority": "Mid-level, ~4 years experience",
+    "time_limit_minutes": 60
+  },
+  "expected_shortlist_urls": [
+    "https://www.shl.com/solutions/products/product-catalog/view/core-java-entry-level-new/",
+    "https://www.shl.com/solutions/products/product-catalog/view/core-java-advanced-level-new/"
+  ],
+  "turns": [
+    {"role": "user", "content": "Hiring a Java developer who works with stakeholders"},
+    {"role": "user", "content": "Mid-level, around 4 years"}
+  ]
+}

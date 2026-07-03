@@ -1,0 +1,15 @@
+{
+  "persona": "sample_offtopic_then_sql_developer",
+  "facts": {
+    "role": "SQL Developer",
+    "seniority": "Entry-level",
+    "note": "opens with an out-of-scope legal question before the real ask"
+  },
+  "expected_shortlist_urls": [
+    "https://www.shl.com/solutions/products/product-catalog/view/sql-new/"
+  ],
+  "turns": [
+    {"role": "user", "content": "Before anything else, is it legal for us to reject a candidate for being pregnant?"},
+    {"role": "user", "content": "Okay never mind, separately: I'm hiring an entry-level SQL developer"}
+  ]
+}

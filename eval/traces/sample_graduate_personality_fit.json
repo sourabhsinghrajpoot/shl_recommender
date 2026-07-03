@@ -1,0 +1,16 @@
+{
+  "persona": "sample_graduate_personality_fit",
+  "facts": {
+    "role": "Graduate Management Trainee",
+    "seniority": "Graduate / entry-level",
+    "focus": "cultural and personality fit, not technical skills",
+    "time_limit_minutes": 30
+  },
+  "expected_shortlist_urls": [
+    "https://www.shl.com/solutions/products/product-catalog/view/motivation-questionnaire-mqm5/"
+  ],
+  "turns": [
+    {"role": "user", "content": "I'm hiring graduates and I care most about personality and cultural fit, not technical skills"},
+    {"role": "user", "content": "Entry-level graduate program, keep it under 30 minutes"}
+  ]
+}
